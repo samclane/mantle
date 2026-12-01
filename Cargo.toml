@@ -29,7 +29,7 @@ xcap = "0.0.12"
 puffin = { "version" = "0.19.1", optional = true }
 puffin_http = { "version" = "0.16.1",  optional = true }
 # Git main for set_is_main_thread (#19); unreleased on crates.io as of 0.5.3.
-rdev = { git = "https://github.com/Narsil/rdev", rev = "b7e201bf80be7b9632207366f277d29fe732b9c1", features = ["serialize"] }
+rdev = { git = "https://github.com/Narsil/rdev", rev = "b7e201bf80be7b9632207366f277d29fe732b9c1", features = ["serialize", "x11"] }
 egui-toast = "0.16.0"
 epaint = { version = "0.30.0" }
 cpal = "0.15.3"

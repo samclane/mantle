@@ -4078,6 +4078,7 @@ dependencies = [
  "objc2-foundation 0.3.2",
  "serde",
  "winapi 0.3.9",
+ "x11",
 ]
 
 [[package]]
