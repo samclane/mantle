@@ -16,7 +16,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [ubuntu-latest, windows-latest, macOS-latest]
+        os: [ubuntu-latest, windows-latest, macos-latest]
     timeout-minutes: 30
     steps:
     - uses: actions/checkout@v4
@@ -123,8 +123,9 @@ jobs:
           ~/.cargo/git/db/
           target/
         key: ${{ runner.os }}-cargo-build-release-${{ matrix.target }}-${{ hashFiles('**/Cargo.toml') }}
-    - name: Install stable toolchain
-      uses: dtolnay/rust-toolchain@stable
+    - name: Install toolchain
+      # Must match rust-toolchain.toml, or `targets` lands on a toolchain cargo doesn't use.
+      uses: dtolnay/rust-toolchain@1.99.1
       with:
         targets: ${{ matrix.target }}
     - name: Install Dependencies

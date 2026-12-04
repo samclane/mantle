@@ -1,0 +1,7 @@
+# ponytail: pinned because xcap 0.0.12 fails to compile on Rust >= 1.100 (never-type
+# fallback change, rust-lang/rust#148922). Every xcap release with the fix (>= 0.1) also makes
+# Monitor/Window !Send on Windows, which the waveform capture thread relies on.
+# Unpin after moving to xcap 0.9 and passing monitor/window IDs into that thread instead.
+[toolchain]
+channel = "1.99.1"
+components = ["clippy", "rustfmt"]
